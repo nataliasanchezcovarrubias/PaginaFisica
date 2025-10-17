@@ -1,0 +1,39 @@
+.encabezado{
+    height: 90vh;
+    background-image: url('../images/fondo1.jpg');
+    background-size: cover;
+}
+.inicio-titulo{
+    color: white;
+    margin-top: 18%;
+ }
+ .primerseccion{
+    height: 200vh;
+    background-image: url('../images/fondo2.jpg');
+    background-size: cover;
+ }
+ .imagen{
+    height: 400px;
+    width: 500px;
+ }
+ .imagen2{
+    height: 400px;
+    width: 500px;
+ }
+ .contenedor2 img{
+   height: 100px;
+   width: 100px;
+ }
+ .colores1{
+    background-color: rgb(219, 255, 214);
+ }
+ .textoP{
+    color: rgb(34, 114, 3);
+ }
+ .container3{
+    background-color: black;
+    color: white;
+ }
+ .links{
+    text-decoration: none;
+ }

@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Fisicos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <!--Navegacion-->
+    <nav class="navbar navbar-expand-lg bg-dark navbar-dark">
+        <div class="container-fluid">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo01" aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarTogglerDemo01">
+            <img src="images/logo.png" alt="logo" class="logo me-2">
+            <a class="navbar-brand" href="#">Fitness</a>
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Equipo</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Rutinas</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Nosotros</a>
+              </li>
+            </ul>
+            <form class="d-flex" role="search">
+              <input class="form-control me-2" type="search" placeholder="Buscar" aria-label="Buscar"/>
+              <button class="btn btn-outline-success" type="submit">Buscar</button>
+            </form>
+          </div>
+        </div>
+      </nav>
+      <!--Encabezado-->
+      <header class="encabezado">
+        <div class="container-fluid">
+          <div class="row">
+            <div class="col-md-12 mt-6 ">
+              <div class="inicio-titulo text-center">
+                <p  class="display-6"><em>Alcansa el limite</em></p>
+                <h1 class="display-1"><strong>Físicos</strong></h1>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </header>
+      <!--Primeraseccion-->
+      <section class="primerseccion py-5">
+              <div class="container">
+            <div class="row align-items-center mb-5">
+                  <!-- Imagen
+-->
+                  <div class="col-md-6">
+                 <img class="imagen" src="images/mujer.jpg" class="  img-fluid" alt="Mujer">
+                 </div>
+                  <!-- Texto -->
+                <div class="col-md-6">
+                  <h2 class="display-1"> <strong>QUIENES SOMOS</strong></h2>
+                  <p class="display-6">Somos un espacio enfocado en personas que desean entrenar con calidad y seguridad, incluso en medio de una rutina agitada.</p>
+                  <a href="#" class="btn btn-dark mt-3">SABER MÁS ></a>
+               </div>
+            </div>
+
+    <div class="row align-items-center">
+        <!-- Texto¡ -->
+        <div class="col-md-6">
+          <h2 class="display-1"><strong>PLANOS</strong></h2>
+          <p class="display-4">Ve mas alla de tus condiciones.</p>
+        </div>
+        <div class="col-md-6 mb-4">
+            <!-- imagen a ls Derecha -->
+        <div class="col-md-6 mb-4">
+          <img class="imagen2" src="images/hombre.jpg" class=" img-fluid " alt="Hombre">
+        </div>
+      </div>
+    </div>
+      </section>
+      <!--galeria-->
+      <section class="galeria py-2">
+        <div id="carouselExampleCaptions" class="carousel slide">
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+              <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+              <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="images/ciclismo.jpg" class="d-block w-100" alt="ciclismo">
+                <div class="carousel-caption d-none d-md-block">
+                  <h5 class="display-2"><strong>ciclismo</strong></h5>
+                  <p class="display-4">Informacion sobre nuestros eventos.</p>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <img src="images/gym.jpg" class="d-block w-100" alt="gym">
+                <div class="carousel-caption d-none d-md-block">
+                  <h5 class="display-2">GYM</h5>
+                  <p class="display-4" >Rutinas de gimnacio.</p>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <img src="images/casa.jpg" class="d-block w-100" alt="casa">
+                <div class="carousel-caption d-none d-md-block">
+                  <h5 class="display-2"> Ejercicios en casa</h5>
+                  <p class="display-4" >Rutinas en casa.</p>
+                </div>
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        
+      </section>
+      <!--Productos-->
+      <section class="prodcutos py-5">
+            <div class="contenedor2">
+              <h2 class=" textoP text-center">Nuestros productos</h2>
+              <div class="row py-5">
+  
+                <div class="col-md text-center h-100 rounded border p-4">
+                  <h4 class="mt-3"><strong>Pesas 35kl</strong></h4>
+                  <img src="images/pesas35.jpg" alt="pesas1">
+                  <p class="mt-5">Dos pesas de 35kl.</p>
+                  <p><strong>$629 MXN</strong></p>
+                </div>
+
+                <div class=" colores1 col-md text-center h-100 p-4">
+                    <h4 class="mt-3"><strong>Pesas 5kl</strong></h4>
+                    <img src="images/lijeras.jpg" alt="pesas2">
+                    <p class="mt-5">Dos pesas lijeras de 5kl.</p>
+                    <p><strong>$200 MXN</strong></p>
+                  </div>
+
+                  <div class=" col-md text-center h-100 rounded border p-4">
+                    <h4 class="mt-3"><strong>Ligas</strong></h4>
+                    <img src="images/ligas.jpg" alt="ligas">
+                    <p class="mt-5">Tres ligas.</p>
+                    <p><strong>$450 MXN</strong></p>
+                  </div>
+
+                  <div class="colores1 col-md text-center h-100 p-4">
+                    <h4 class="mt-3"><strong>Saco de boxeo</strong></h4>
+                    <img src="images/saco.jpg" alt="saco">
+                    <p class="mt-5">Saco de boxeo grande</p>
+                    <p><strong>$786 MXN</strong></p>
+                  </div>
+
+                  <div class="col-md text-center h-100 rounded border p-4">
+                    <h4 class="mt-3"><strong>Rueda de abdomen</strong></h4>
+                    <img src="images/rueda.jpg" alt="rueda">
+                    <p class="mt-5">Rueda para el abdomen</p>
+                    <p><strong>$102 MXN</strong></p>
+                  </div>
+  
+              </div>
+                   <!--Separacion epicadefinitiva-->
+                   <h2 class=" textoP text-center py-2">Nuestros Servicios</h2>
+
+                   <div class="row py-5">
+  
+                    <div class="col-md text-center h-100 rounded border p-4">
+                      <h4 class="mt-3"><strong>Entrenamiento personal</strong></h4>
+                      <img src="images/entrenador.jpg" alt="pesas1">
+                      <p class="mt-3">Contamos con entrenadores.</p>
+                      <a href="#" class="btn btn-dark mt-3">SABER MÁS ></a>
+                    </div>
+    
+                    <div class=" colores1 col-md text-center  p-4">
+                        <h4 class="mt-3"><strong>Clases grupales</strong></h4>
+                        <img src="images/clases.jpg" alt="pesas2">
+                        <p class="mt-5">Clases de boxeo y zumba.</p>
+                        <a href="#" class="btn btn-dark mt-3">SABER MÁS ></a>
+                      </div>
+    
+                      <div class=" col-md text-center rounded border p-4">
+                        <h4 class="mt-3"><strong>Asesoramiento nutricional</strong></h4>
+                        <img src="images/nutriologa.jpg" alt="ligas">
+                        <p class="mt-3">Contamos con nutriologos.</p>
+                        <a href="#" class="btn btn-dark mt-3">SABER MÁS ></a>
+                      </div>
+    
+                      <div class="colores1 col-md text-center p-4">
+                        <h4 class="mt-3"><strong>Sauna</strong></h4>
+                        <img src="images/sauna.jpg" alt="saco">
+                        <p class="mt-5">Contamos con sauna</p>
+                        <a href="#" class="btn btn-dark mt-3">SABER MÁS ></a>
+                      </div>
+    
+                      <div class="col-md text-center rounded border p-4">
+                        <h4 class="mt-3"><strong>Vestuarios con regaderas</strong></h4>
+                        <img src="images/regaderas.jpg" alt="rueda">
+                        <p class="mt-3">Contamos con regaderas</p>
+                        <a href="#" class="btn btn-dark mt-3">SABER MÁS ></a>
+                      </div>
+      
+                  </div>
+
+      </section>
+      <!--Promociones y agregados-->
+      <section class="promociones py-5">
+        <div class="container">
+            <h2 class=" textoP text-center mb-5 display-4"><strong>Promociónes</strong></h2>
+            <div class="row">
+              <div class="text-center col-md p-2">
+                <img src="images/promo1.jpg" alt="promo1">
+              </div>
+              <div class=" text-center col-md p-2">
+                <img src="images/promo2.jpg" alt="promo2">
+              </div>
+              <div class=" text-center col-md p-2">
+                <img src="images/promo3.jpg" alt="promo3">
+              </div>
+              
+            </div>
+          </div>
+          <section class="py-5">
+            <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
+                <symbol id="exclamation-triangle-fill" viewBox="0 0 16 16">
+                    <path d="M8.982 1.566a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566zM8 5c.535 0 .954.462.9.995l-.35 3.507a.552.552 0 0 1-1.1 0L7.1 5.995A.905.905 0 0 1 8 5zm.002 6a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/>
+                  </symbol>
+              </svg>
+              <div class="alert alert-success d-flex align-items-center" role="alert">
+                <svg class="bi flex-shrink-0 me-2" role="img" aria-label="Success:"><use xlink:href="#exclamation-triangle-fill"/></svg>
+                <div>
+                  <h4>¡Advertencia Fitness!</h4>
+                  <p class="mb-2">El sobreentrenamiento puede causar lesiones graves, rabdomiólisis y daño renal. Escucha a tu cuerpo el dolor extremo <strong> NO es normal </strong> Consulta a un profesional antes de iniciar cualquier rutina intensa.</p>
+                </div>
+              </div>
+          </section>
+
+
+
+          <section>
+            <div class="container">
+                <div class="row">
+                    <div class="card text-center col-md p-2 m-2" style="width: 18rem;">
+                        <img src="images/boxeo.jpg" class="card-img-top" alt="boxeo">
+                        <div class="card-body ">
+                          <h5 class="card-title">Clases de boxeo</h5>
+                          <p class="card-text">Entrenamiento desde principiante, basico, intermedio y profecional.</p>
+                          <a href="#" class="btn btn-primary">Unirme</a>
+                        </div>
+                      </div>
+                      <div class="card text-center col-md p-2 m-2" style="width: 18rem;">
+                        <img src="images/zumba.jpg" class="card-img-top" alt="zumba">
+                        <div class="card-body">
+                          <h5 class="card-title">Clases de zumba</h5>
+                          <p class="card-text">Contamos con maestros y grupos de zumba.</p>
+                          <a href="#" class="btn btn-primary">Unirme</a>
+                        </div>
+                      </div>
+                      <div class="card text-center col-md p-2 m-2" style="width: 18rem;">
+                        <img src="images/ciclistas.jpg" class="card-img-top" alt="ciclismo">
+                        <div class="card-body">
+                          <h5 class="card-title">Ciclismo</h5>
+                          <p class="card-text">Quieres formar parte de nuestro equipo de ciclistas unete a nosotros en nuestro camino.</p>
+                          <a href="#" class="btn btn-primary">Unirme</a>
+                        </div>
+                      </div>
+                </div>
+            </div>
+          </section>
+      </section>
+
+
+
+      <!--Pie de pagina-->
+      <footer>
+        <div class="container3">
+              <div class="row align-items-center">
+                <div class="col-md-6">
+              <div> 
+                 <p class=" m-5 mb-2 me-2">Síguenos en redes sociales:</p>
+                    <nav class=" m-5 mt-1">
+                         <a href="https://facebook.com/" target="_blank" class="m-2 text-decoration-none text-success">
+                        <i class="fab fa-facebook"></i>
+                         </a>
+                         <a href="https://instagram.com/" target="_blank" class="m-2 text-decoration-none text-success">
+                         <i class="fab fa-instagram"></i>
+                         </a>
+                         <a href="https://twitter.com/" target="_blank" class="m-2 text-decoration-none text-success">
+                         <i class="fab fa-x-twitter"></i>
+                        </a>
+                    </nav>
+                    </div>
+                </div>
+                <div class="col-md-6 text-md-5 ">
+                    <p>&copy; Copyright Todos los derechos reservados</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
